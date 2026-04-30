@@ -11,14 +11,13 @@ class Recipient extends Model
 
     protected $fillable = [
         'name', 'pic_name', 'phone', 'email', 'address',
-        'latitude', 'longitude', 'jenis_penerima',
+        'kecamatan', 'kota',          // Ganti lat/lng → wilayah administratif
+        'jenis_penerima',
         'urgensi_penerima', 'kapasitas', 'jumlah_penerima',
         'catatan', 'status',
     ];
 
     protected $casts = [
-        'latitude'         => 'decimal:7',
-        'longitude'        => 'decimal:7',
         'urgensi_penerima' => 'integer',
         'kapasitas'        => 'integer',
         'jumlah_penerima'  => 'integer',

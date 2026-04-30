@@ -11,12 +11,8 @@ class Restaurant extends Model
 
     protected $fillable = [
         'name', 'owner_name', 'phone', 'email', 'address',
-        'latitude', 'longitude', 'jenis_usaha', 'status', 'source_file',
-    ];
-
-    protected $casts = [
-        'latitude'  => 'decimal:7',
-        'longitude' => 'decimal:7',
+        'kecamatan', 'kota',     
+        'jenis_usaha', 'status',
     ];
 
     public function donations(): \Illuminate\Database\Eloquent\Relations\HasMany

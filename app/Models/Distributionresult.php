@@ -11,10 +11,10 @@ class DistributionResult extends Model
 
     protected $fillable = [
         'session_id', 'donation_id', 'recipient_id',
-        'norm_jumlah_makanan', 'norm_jarak', 'norm_urgensi_penerima',
+        'norm_jumlah_makanan', 'norm_wilayah', 'norm_urgensi_penerima',
         'norm_waktu_kadaluarsa', 'norm_kapasitas',
         'y_score', 'rank', 'kategori_distribusi',
-        'jarak_km', 'kategori_jarak',
+        'wilayah_score', 'wilayah_label',
         'jumlah_makanan', 'waktu_kadaluarsa', 'urgensi_penerima', 'kapasitas',
         'status_distribusi', 'distributed_at', 'catatan',
     ];
@@ -22,7 +22,7 @@ class DistributionResult extends Model
     protected $casts = [
         'rank'             => 'integer',
         'y_score'          => 'decimal:6',
-        'jarak_km'         => 'decimal:3',
+        'wilayah_score'    => 'integer',
         'jumlah_makanan'   => 'decimal:2',
         'waktu_kadaluarsa' => 'integer',
         'urgensi_penerima' => 'integer',
